@@ -1,4 +1,4 @@
-A mod that allows precise control over mob spawn restriction zones, mob spawn and griefing setting
+A Minecraft mod that allows precise control over mob spawn restriction zones, mob spawn and griefing setting
 
 by default, press K+C to open the config menu.
 
